@@ -1,0 +1,18 @@
+# Single-class burger detection dataset config.
+#
+# Source: complete-food (Roboflow Universe, workspace `food-becxj`)
+#   https://universe.roboflow.com/food-becxj/complete-food
+#
+# Raw images are NOT stored in this repo. notebook.ipynb (Section 2) downloads
+# the multi-class food dataset and filters it to a single `burger` class,
+# writing the real config to `burger-only/data.yaml`. This file documents the
+# resulting layout.
+
+path: ./burger-only
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names:
+  - burger
